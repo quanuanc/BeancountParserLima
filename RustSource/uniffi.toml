@@ -1,0 +1,10 @@
+[bindings.swift]
+module_name = "BeancountParserLimaBindings"
+ffi_module_name = "BeancountParserLimaFFI"
+generate_immutable_records = true
+
+[bindings.swift.custom_types.Decimal]
+imports = ["Foundation"]
+type_name = "Decimal"
+into_custom = "{ Decimal(string: String($0)) ?? Decimal.zero }"
+from_custom = "{ String(describing: $0) }"

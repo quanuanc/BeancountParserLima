@@ -1,0 +1,24 @@
+# SwiftPM/Xcode
+.build/
+.swiftpm/
+**/.build/
+**/.swiftpm/
+xcuserdata/
+*.xcuserstate
+*.xcworkspace
+XCFrameworks/
+
+# Rust
+**/target/
+
+# macOS
+.DS_Store
+
+# Debug symbols
+*.dSYM/
+
+# Logs
+*.log
+
+# Local tooling
+.claude/

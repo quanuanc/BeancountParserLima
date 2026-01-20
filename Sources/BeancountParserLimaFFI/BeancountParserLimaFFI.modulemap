@@ -1,0 +1,4 @@
+module BeancountParserLimaFFI {
+    header "BeancountParserLimaFFI.h"
+    export *
+}

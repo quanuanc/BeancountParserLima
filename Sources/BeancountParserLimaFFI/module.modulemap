@@ -1,0 +1,5 @@
+framework module BeancountParserLimaFFI {
+    umbrella header "BeancountParserLimaFFI.h"
+    export *
+    module * { export * }
+}

@@ -1,0 +1,21 @@
+[package]
+name = "beancount-parser-lima-ffi"
+version = "0.1.0"
+edition = "2021"
+license = "MIT"
+description = "FFI bindings for beancount-parser-lima"
+
+[lib]
+crate-type = ["staticlib", "cdylib"]
+name = "beancount_parser_lima_ffi"
+
+[dependencies]
+beancount-parser-lima = { git = "https://github.com/tesujimath/beancount-parser-lima", rev = "753d9ee10ce2792cdcdc03073b00512e96a4c525" }
+uniffi = { version = "=0.28.2", features = ["cli"] }
+rust_decimal = "1.37"
+time = "0.3"
+thiserror = "2.0"
+chumsky = "1.0.0-alpha.8"
+
+[build-dependencies]
+uniffi = { version = "=0.28.2", features = ["build"] }
